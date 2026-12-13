@@ -1,0 +1,2660 @@
+{
+  "from": "v1.12.2.8",
+  "to": "v1.12.3.0",
+  "species": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": 15,
+        "name": "Beedrill",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              405,
+              440,
+              676,
+              806
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "Pikachu",
+        "changes": [
+          {
+            "field": "form:cool-cosplay:passive",
+            "before": 89,
+            "after": 252
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "name": "Meowth",
+        "changes": [
+          {
+            "field": "cost",
+            "before": 3,
+            "after": 2
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "name": "Machop",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              693
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              693
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              693
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "name": "Cloyster",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 246,
+            "after": 5
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "name": "Kingler",
+        "changes": [
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              92,
+              145,
+              140,
+              60,
+              65,
+              73
+            ],
+            "after": [
+              90,
+              145,
+              140,
+              60,
+              70,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "name": "Kangaskhan",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              480
+            ],
+            "removed": [
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "id": 121,
+        "name": "Starmie",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              861
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "name": "Mr. Mime",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              114
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 127,
+        "name": "Pinsir",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              679,
+              884,
+              912
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "name": "Eevee",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "name": "Porygon",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 120,
+                "level": -1
+              }
+            ],
+            "removed": []
+          },
+          {
+            "field": "tms",
+            "added": [
+              109,
+              120,
+              521
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 143,
+        "name": "Snorlax",
+        "changes": [
+          {
+            "field": "form:gigantamax:passive",
+            "before": 247,
+            "after": 82
+          },
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              210,
+              130,
+              65,
+              85,
+              120,
+              30
+            ],
+            "after": [
+              210,
+              120,
+              65,
+              115,
+              120,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "id": 154,
+        "name": "Meganium",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              676
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 168,
+        "name": "Ariados",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              372
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 181,
+        "name": "Ampharos",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              804
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 196,
+        "name": "Espeon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 197,
+        "name": "Umbreon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 223,
+        "name": "Remoraid",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 86,
+            "after": 320
+          },
+          {
+            "field": "eggMoves",
+            "added": [
+              905
+            ],
+            "removed": [
+              850
+            ]
+          }
+        ]
+      },
+      {
+        "id": 224,
+        "name": "Octillery",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 86,
+            "after": 320
+          }
+        ]
+      },
+      {
+        "id": 229,
+        "name": "Houndoom",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              815
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 233,
+        "name": "Porygon2",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 120,
+                "level": -1
+              }
+            ],
+            "removed": []
+          },
+          {
+            "field": "tms",
+            "added": [
+              109,
+              120,
+              521
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 235,
+        "name": "Smeargle",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              717
+            ],
+            "removed": [
+              864
+            ]
+          }
+        ]
+      },
+      {
+        "id": 308,
+        "name": "Medicham",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              811
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 310,
+        "name": "Manectric",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              884,
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 319,
+        "name": "Sharpedo",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              886
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 323,
+        "name": "Camerupt",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              807
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 325,
+        "name": "Spoink",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 316,
+                "level": 1
+              },
+              {
+                "move": 95,
+                "level": 18
+              },
+              {
+                "move": 109,
+                "level": 21
+              },
+              {
+                "move": 248,
+                "level": 55
+              }
+            ],
+            "removed": [
+              {
+                "move": 316,
+                "level": 10
+              },
+              {
+                "move": 109,
+                "level": 18
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 326,
+        "name": "Grumpig",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 316,
+                "level": 1
+              },
+              {
+                "move": 95,
+                "level": 18
+              },
+              {
+                "move": 109,
+                "level": 21
+              },
+              {
+                "move": 248,
+                "level": 65
+              }
+            ],
+            "removed": [
+              {
+                "move": 316,
+                "level": 10
+              },
+              {
+                "move": 109,
+                "level": 18
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 335,
+        "name": "Zangoose",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              369
+            ],
+            "removed": [
+              245
+            ]
+          }
+        ]
+      },
+      {
+        "id": 336,
+        "name": "Seviper",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              438,
+              799
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 351,
+        "name": "Castform",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              886
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 352,
+        "name": "Kecleon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              438,
+              799
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 358,
+        "name": "Chimecho",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              103
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 359,
+        "name": "Absol",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 377,
+        "name": "Regirock",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 68,
+                "level": 1
+              }
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 378,
+        "name": "Regice",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 243,
+                "level": 1
+              }
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 379,
+        "name": "Registeel",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 368,
+                "level": 1
+              }
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 381,
+        "name": "Latios",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 377,
+                "level": -1
+              },
+              {
+                "move": 273,
+                "level": 32
+              }
+            ],
+            "removed": [
+              {
+                "move": 377,
+                "level": 32
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 407,
+        "name": "Roserade",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 409,
+        "name": "Rampardos",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              800
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 411,
+        "name": "Bastiodon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              798
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 425,
+        "name": "Drifloon",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              177
+            ],
+            "removed": [
+              613
+            ]
+          }
+        ]
+      },
+      {
+        "id": 427,
+        "name": "Buneary",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              577
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 428,
+        "name": "Lopunny",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              577,
+              884,
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 439,
+        "name": "Mime Jr.",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              114
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 453,
+        "name": "Croagunk",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              818
+            ],
+            "removed": [
+              837
+            ]
+          }
+        ]
+      },
+      {
+        "id": 459,
+        "name": "Snover",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 202,
+            "after": 81
+          }
+        ]
+      },
+      {
+        "id": 460,
+        "name": "Abomasnow",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 202,
+            "after": 81
+          }
+        ]
+      },
+      {
+        "id": 470,
+        "name": "Leafeon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 471,
+        "name": "Glaceon",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              583
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 472,
+        "name": "Gliscor",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 137,
+            "after": 181
+          }
+        ]
+      },
+      {
+        "id": 474,
+        "name": "Porygon-Z",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 120,
+                "level": -1
+              }
+            ],
+            "removed": []
+          },
+          {
+            "field": "tms",
+            "added": [
+              109,
+              120,
+              319,
+              521
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 480,
+        "name": "Uxie",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              740
+            ],
+            "removed": [
+              855
+            ]
+          }
+        ]
+      },
+      {
+        "id": 485,
+        "name": "Heatran",
+        "changes": [
+          {
+            "field": "form:mega:abilities",
+            "before": [
+              18,
+              0,
+              18
+            ],
+            "after": [
+              195,
+              0,
+              195
+            ]
+          },
+          {
+            "field": "tms",
+            "added": [],
+            "removed": [
+              660
+            ]
+          }
+        ]
+      },
+      {
+        "id": 488,
+        "name": "Cresselia",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 502,
+                "level": 1
+              },
+              {
+                "move": 236,
+                "level": 24
+              },
+              {
+                "move": 163,
+                "level": 27
+              },
+              {
+                "move": 427,
+                "level": 30
+              },
+              {
+                "move": 375,
+                "level": 36
+              },
+              {
+                "move": 219,
+                "level": 42
+              },
+              {
+                "move": 94,
+                "level": 48
+              },
+              {
+                "move": 585,
+                "level": 54
+              },
+              {
+                "move": 248,
+                "level": 60
+              },
+              {
+                "move": 849,
+                "level": 66
+              }
+            ],
+            "removed": [
+              {
+                "move": 502,
+                "level": 24
+              },
+              {
+                "move": 236,
+                "level": 27
+              },
+              {
+                "move": 163,
+                "level": 30
+              },
+              {
+                "move": 427,
+                "level": 36
+              },
+              {
+                "move": 375,
+                "level": 42
+              },
+              {
+                "move": 219,
+                "level": 48
+              },
+              {
+                "move": 94,
+                "level": 54
+              },
+              {
+                "move": 585,
+                "level": 60
+              },
+              {
+                "move": 248,
+                "level": 66
+              },
+              {
+                "move": 849,
+                "level": 72
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 500,
+        "name": "Emboar",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 303,
+                "level": -1
+              }
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 505,
+        "name": "Watchog",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 510,
+        "name": "Liepard",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 512,
+        "name": "Simisage",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              803
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 514,
+        "name": "Simisear",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              807,
+              915
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 531,
+        "name": "Audino",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              886
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 554,
+        "name": "Darumaka",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              9
+            ],
+            "removed": [
+              729
+            ]
+          }
+        ]
+      },
+      {
+        "id": 570,
+        "name": "Zorua",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              482,
+              396
+            ],
+            "removed": [
+              919,
+              548
+            ]
+          }
+        ]
+      },
+      {
+        "id": 577,
+        "name": "Solosis",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              295,
+              396
+            ],
+            "removed": [
+              296,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "id": 584,
+        "name": "Vanilluxe",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              861
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 590,
+        "name": "Foongus",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              491
+            ],
+            "removed": [
+              492
+            ]
+          }
+        ]
+      },
+      {
+        "id": 594,
+        "name": "Alomomola",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              503
+            ],
+            "removed": [
+              812
+            ]
+          }
+        ]
+      },
+      {
+        "id": 633,
+        "name": "Deino",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 99,
+            "after": 125
+          }
+        ]
+      },
+      {
+        "id": 634,
+        "name": "Zweilous",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 99,
+            "after": 125
+          }
+        ]
+      },
+      {
+        "id": 639,
+        "name": "Terrakion",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 442,
+                "level": 67
+              }
+            ],
+            "removed": [
+              {
+                "move": 484,
+                "level": 67
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 646,
+        "name": "Kyurem",
+        "changes": [
+          {
+            "field": "form:black:passive",
+            "before": 289,
+            "after": 117
+          },
+          {
+            "field": "form:white:passive",
+            "before": 288,
+            "after": 117
+          }
+        ]
+      },
+      {
+        "id": 652,
+        "name": "Chesnaught",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              798
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 658,
+        "name": "Greninja",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              806
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 661,
+        "name": "Fletchling",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              339,
+              136
+            ],
+            "removed": [
+              529,
+              457
+            ]
+          }
+        ]
+      },
+      {
+        "id": 675,
+        "name": "Pangoro",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              693
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 680,
+        "name": "Doublade",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              428
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 681,
+        "name": "Aegislash",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              428,
+              809
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 683,
+        "name": "Aromatisse",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              914
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 686,
+        "name": "Inkay",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              428
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 687,
+        "name": "Malamar",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              398,
+              428
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 688,
+        "name": "Binacle",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 157,
+            "after": 14
+          }
+        ]
+      },
+      {
+        "id": 689,
+        "name": "Barbaracle",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 157,
+            "after": 14
+          },
+          {
+            "field": "form:mega:passive",
+            "before": 99,
+            "after": 14
+          }
+        ]
+      },
+      {
+        "id": 695,
+        "name": "Heliolisk",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              884,
+              885
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 696,
+        "name": "Tyrunt",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              913
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 697,
+        "name": "Tyrantrum",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              913
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 699,
+        "name": "Aurorus",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              861,
+              886
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 701,
+        "name": "Hawlucha",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              403
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 780,
+        "name": "Drampa",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              913
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 793,
+        "name": "Nihilego",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              202
+            ],
+            "removed": [
+              414
+            ]
+          }
+        ]
+      },
+      {
+        "id": 821,
+        "name": "Rookidee",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              297
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 822,
+        "name": "Corvisquire",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              297
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 823,
+        "name": "Corviknight",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              297
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 842,
+        "name": "Appletun",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 273,
+            "after": 139
+          },
+          {
+            "field": "form:gigantamax:passive",
+            "before": 273,
+            "after": 139
+          }
+        ]
+      },
+      {
+        "id": 851,
+        "name": "Centiskorch",
+        "changes": [
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              130,
+              125,
+              75,
+              94,
+              100,
+              101
+            ],
+            "after": [
+              130,
+              125,
+              70,
+              95,
+              100,
+              105
+            ]
+          }
+        ]
+      },
+      {
+        "id": 854,
+        "name": "Sinistea",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 11,
+            "after": 5
+          },
+          {
+            "field": "form:phony:passive",
+            "before": 11,
+            "after": 5
+          }
+        ]
+      },
+      {
+        "id": 855,
+        "name": "Polteageist",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 11,
+            "after": 5
+          },
+          {
+            "field": "form:phony:passive",
+            "before": 11,
+            "after": 5
+          }
+        ]
+      },
+      {
+        "id": 858,
+        "name": "Hatterene",
+        "changes": [
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              87,
+              100,
+              110,
+              146,
+              118,
+              49
+            ],
+            "after": [
+              87,
+              110,
+              110,
+              146,
+              118,
+              39
+            ]
+          }
+        ]
+      },
+      {
+        "id": 861,
+        "name": "Grimmsnarl",
+        "changes": [
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              130,
+              138,
+              75,
+              110,
+              92,
+              65
+            ],
+            "after": [
+              130,
+              140,
+              75,
+              105,
+              90,
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "id": 863,
+        "name": "Perrserker",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              339
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 866,
+        "name": "Mr. Rime",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              114,
+              861
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 869,
+        "name": "Alcremie",
+        "changes": [
+          {
+            "field": "form:gigantamax:stats",
+            "before": [
+              105,
+              70,
+              85,
+              130,
+              141,
+              64
+            ],
+            "after": [
+              110,
+              60,
+              85,
+              135,
+              141,
+              64
+            ]
+          }
+        ]
+      },
+      {
+        "id": 890,
+        "name": "Eternatus",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 482,
+                "level": 64
+              },
+              {
+                "move": 322,
+                "level": 72
+              }
+            ],
+            "removed": [
+              {
+                "move": 322,
+                "level": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 894,
+        "name": "Regieleki",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 219,
+                "level": 1
+              }
+            ],
+            "removed": []
+          },
+          {
+            "field": "tms",
+            "added": [
+              219
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 895,
+        "name": "Regidrago",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 219,
+                "level": 1
+              }
+            ],
+            "removed": []
+          },
+          {
+            "field": "tms",
+            "added": [
+              219
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 898,
+        "name": "Calyrex",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 139,
+            "after": 210
+          }
+        ]
+      },
+      {
+        "id": 919,
+        "name": "Nymble",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              508
+            ],
+            "removed": [
+              817
+            ]
+          }
+        ]
+      },
+      {
+        "id": 944,
+        "name": "Shroodle",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              390
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 945,
+        "name": "Grafaiai",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              390
+            ],
+            "removed": [
+              660
+            ]
+          }
+        ]
+      },
+      {
+        "id": 977,
+        "name": "Dondozo",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              231
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 978,
+        "name": "Tatsugiri",
+        "changes": [
+          {
+            "field": "form:mega-curly:abilities",
+            "before": [
+              114,
+              0,
+              114
+            ],
+            "after": [
+              320,
+              0,
+              320
+            ]
+          },
+          {
+            "field": "form:mega-curly:passive",
+            "before": 185,
+            "after": 293
+          },
+          {
+            "field": "form:mega-droopy:abilities",
+            "before": [
+              114,
+              0,
+              114
+            ],
+            "after": [
+              320,
+              0,
+              320
+            ]
+          },
+          {
+            "field": "form:mega-droopy:passive",
+            "before": 185,
+            "after": 293
+          },
+          {
+            "field": "form:mega-stretchy:abilities",
+            "before": [
+              114,
+              0,
+              114
+            ],
+            "after": [
+              320,
+              0,
+              320
+            ]
+          },
+          {
+            "field": "form:mega-stretchy:passive",
+            "before": 185,
+            "after": 293
+          },
+          {
+            "field": "eggMoves",
+            "added": [
+              503
+            ],
+            "removed": [
+              868
+            ]
+          },
+          {
+            "field": "tms",
+            "added": [
+              813
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 993,
+        "name": "Iron Jugulis",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              85
+            ],
+            "removed": [
+              355
+            ]
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Raging Bolt",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              847
+            ],
+            "removed": [
+              879
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2052,
+        "name": "Meowth",
+        "changes": [
+          {
+            "field": "cost",
+            "before": 3,
+            "after": 2
+          }
+        ]
+      },
+      {
+        "id": 2658,
+        "name": "Greninja",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              806
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 4052,
+        "name": "Meowth",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              339
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 4079,
+        "name": "Slowpoke",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 12,
+            "after": 268
+          }
+        ]
+      },
+      {
+        "id": 4122,
+        "name": "Mr. Mime",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              114
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 6157,
+        "name": "Typhlosion",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              25,
+              595
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 6503,
+        "name": "Samurott",
+        "changes": [
+          {
+            "field": "tms",
+            "added": [
+              276
+            ],
+            "removed": []
+          }
+        ]
+      },
+      {
+        "id": 6570,
+        "name": "Zorua",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              396
+            ],
+            "removed": [
+              548
+            ]
+          }
+        ]
+      },
+      {
+        "id": 8901,
+        "name": "Ursaluna",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              714
+            ],
+            "removed": [
+              586
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "moves": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": 16,
+        "name": "Gust",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "A gust of wind is whipped up by wings and launched at the target to inflict damage. This move can hit a target that’s in the air from Fly, Bounce, or Sky Drop with its power doubled.",
+            "after": "A gust of wind is whipped up by wings and launched at the target to inflict damage. This move can hit a target that’s in the air from Fly, Bounce, or Sky Drop, doubling the damage dealt to the target."
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "name": "Bind",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "A long body, tentacles, or the like are used to bind and squeeze the target. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "A long body, tentacles, or the like are used to bind and squeeze the target. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Wrap",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "A long body, vines, or the like are used to wrap and squeeze the target. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "A long body, vines, or the like are used to wrap and squeeze the target. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "name": "Surf",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user attacks everything around it by swamping its surroundings with a giant wave. This move’s power is doubled against targets submerged with Dive.",
+            "after": "The user attacks everything around it by swamping its surroundings with a giant wave. This move can hit targets that are submerged with Dive, doubling the damage dealt to the target."
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "name": "Fire Spin",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user traps the target inside a fierce vortex of fire. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The user traps the target inside a fierce vortex of fire. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "name": "Earthquake",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user sets off an earthquake that strikes every Pokémon around it. This move’s power is doubled against targets underground from Dig, and halved while Grassy Terrain is active.",
+            "after": "The user sets off an earthquake that strikes every Pokémon around it. This move’s power is doubled against targets underground from using Dig, and halved while Grassy Terrain is active."
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "name": "Fissure",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user opens up a fissure in the ground and drops the target in. The target faints instantly if this attack hits, unless it is a Boss Pokémon. The accuracy of this move is fixed at 30%.",
+            "after": "The user opens up a fissure in the ground and drops the target in. The target faints instantly if this attack hits, unless it is a Boss Pokémon. The accuracy of this move is fixed at 30% and can hit a target underground from using Dig."
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "Screech",
+        "changes": [
+          {
+            "field": "accuracy",
+            "before": 85,
+            "after": 100
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "name": "Clamp",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The target is clamped and squeezed by the user’s very thick and sturdy shell. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The target is clamped and squeezed by the user’s very thick and sturdy shell. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 157,
+        "name": "Rock Slide",
+        "changes": [
+          {
+            "field": "accuracy",
+            "before": 90,
+            "after": 95
+          },
+          {
+            "field": "chance",
+            "before": 30,
+            "after": 20
+          },
+          {
+            "field": "effect",
+            "before": "Large boulders are hurled at opposing Pokémon to inflict damage. This move has a 30% chance of making the targets flinch.",
+            "after": "Large boulders are hurled at opposing Pokémon to inflict damage. This move has a 20% chance of making the targets flinch."
+          }
+        ]
+      },
+      {
+        "id": 211,
+        "name": "Steel Wing",
+        "changes": [
+          {
+            "field": "accuracy",
+            "before": 90,
+            "after": 100
+          }
+        ]
+      },
+      {
+        "id": 222,
+        "name": "Magnitude",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user attacks everything around it with a ground-shaking quake. Its power varies based on the magnitude of the quake, with the possibility of being 10, 30, 50, 70, 90, 110, or 150 power. This move’s power is doubled against targets underground from Dig, and halved while Grassy Terrain is active.",
+            "after": "The user attacks everything around it with a ground-shaking quake. Its power varies based on the magnitude of the quake, with the possibility of being 10, 30, 50, 70, 90, 110, or 150 power. This move’s power is doubled against targets underground from using Dig, and halved while Grassy Terrain is active."
+          }
+        ]
+      },
+      {
+        "id": 239,
+        "name": "Twister",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user whips up a vicious tornado to tear at opposing Pokémon. This move has a 20% chance of making targets flinch, and can also hit a target that’s in the air from Fly, Bounce, or Sky Drop with its power doubled.",
+            "after": "The user whips up a vicious tornado to tear at opposing Pokémon. This move has a 20% chance of making targets flinch. This move can hit a target that’s in the air from Fly, Bounce, or Sky Drop, doubling the damage dealt to the target."
+          }
+        ]
+      },
+      {
+        "id": 250,
+        "name": "Whirlpool",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user traps the target inside a violent, swirling whirlpool. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. This move’s power is doubled against targets submerged with Dive.",
+            "after": "The user traps the target inside a violent, swirling whirlpool. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time. This move can hit targets that are submerged with Dive, doubling the damage dealt to the target."
+          }
+        ]
+      },
+      {
+        "id": 319,
+        "name": "Metal Sound",
+        "changes": [
+          {
+            "field": "accuracy",
+            "before": 85,
+            "after": 100
+          }
+        ]
+      },
+      {
+        "id": 328,
+        "name": "Sand Tomb",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user traps the target inside a harshly raging sandstorm. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The user traps the target inside a harshly raging sandstorm. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 386,
+        "name": "Punishment",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "This move’s power is increased by 20 for each stage that the target’s stats have been boosted.",
+            "after": "This move’s power starts at 60 and is increased by 20 for each stage that the target’s stats have been boosted, up to a maximum power of 200."
+          }
+        ]
+      },
+      {
+        "id": 463,
+        "name": "Magma Storm",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user traps the target inside a maelstrom of fire. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The user traps the target inside a maelstrom of fire. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 479,
+        "name": "Smack Down",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user throws a stone or similar projectile to attack the target. This move can hit opposing Pokémon that are in the air, including those using Fly, Bounce, or Sky Drop, knocking them down to the ground.",
+            "after": "The user throws a stone or similar projectile to attack the target. This move can hit and knock down opposing Pokémon that are in the air, including those using Fly, Bounce, or Sky Drop."
+          }
+        ]
+      },
+      {
+        "id": 507,
+        "name": "Sky Drop",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user takes the target into the sky on the first turn, then drops it during the next turn. The target cannot attack while in the sky.",
+            "after": "The user takes the target into the sky on the first turn, then drops it during the next turn. The target cannot attack while in the sky. This move fails if it’s used on a target that weighs 440.9 lbs (200 kg) or more."
+          }
+        ]
+      },
+      {
+        "id": 524,
+        "name": "Frost Breath",
+        "changes": [
+          {
+            "field": "accuracy",
+            "before": 90,
+            "after": 100
+          }
+        ]
+      },
+      {
+        "id": 537,
+        "name": "Steamroller",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user crushes its target by rolling over the target with its rolled-up body. This move has a 30% chance of making the target flinch.",
+            "after": "The user crushes its target by rolling over the target with its rolled-up body. This move has a 30% chance of making the target flinch. If the target has used Minimize, this move’s power is doubled and it will be sure to hit."
+          }
+        ]
+      },
+      {
+        "id": 614,
+        "name": "Thousand Arrows",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user attacks by generating countless arrows from its internal energy and raining them down upon targets. This move can hit opposing Pokémon that are in the air, including those using Fly, Bounce, or Sky Drop, knocking them down to the ground.",
+            "after": "The user attacks by generating countless arrows from itself and raining them down upon targets. This move can hit and knock down opposing Pokémon that are in the air, including those using Fly, Bounce, or Sky Drop."
+          }
+        ]
+      },
+      {
+        "id": 736,
+        "name": "Glitzy Glow",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user bombards the target with telekinetic force. A wondrous wall of light is put up to halve the damage taken from special moves. In Double Battles, this damage is reduced by 1/3 instead.",
+            "after": "The user bombards the target with telekinetic force. A wondrous wall of light is put up to halve the damage taken from special moves for 5 turns. In Double Battles, this damage is reduced by 1/3 instead."
+          }
+        ]
+      },
+      {
+        "id": 737,
+        "name": "Baddy Bad",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user acts bad and attacks the target. A wondrous wall of light is put up to halve the damage taken from physical moves. In Double Battles, this damage is reduced by 1/3 instead.",
+            "after": "The user acts bad and attacks the target. A wondrous wall of light is put up to halve the damage taken from physical moves for 5 turns. In Double Battles, this damage is reduced by 1/3 instead."
+          }
+        ]
+      },
+      {
+        "id": 753,
+        "name": "Octolock",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user locks the target in and prevents it from fleeing or switching out of battle. This move also lowers the target’s Defense and Sp. Def every turn.",
+            "after": "The user locks the target in and prevents it from fleeing or switching out of battle. This move also lowers the target’s Defense and Sp. Def stats every turn."
+          }
+        ]
+      },
+      {
+        "id": 779,
+        "name": "Snap Trap",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user snares the target in a snap trap. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The user snares the target in a snap trap. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 819,
+        "name": "Thunder Cage",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user traps the target inside a cage of sparking electricity. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn.",
+            "after": "The user traps the target inside a cage of sparking electricity. For 4-5 turns, the target takes damage equal to 1/8 of its max HP at the end of every turn. The target can’t flee or be switched out of battle during this time."
+          }
+        ]
+      },
+      {
+        "id": 908,
+        "name": "Burning Bulwark",
+        "changes": [
+          {
+            "field": "effect",
+            "before": "The user intensely heats up a part of its body, protecting it from attacks and also causing burns to any attacker that makes direct contact with it.",
+            "after": "The user intensely heats up a part of its body, protecting it from attacks and also causing burns to any attacker that makes direct contact with it. With each consecutive use, this move’s chance of success becomes 1/3 of what it was before."
+          }
+        ]
+      }
+    ]
+  },
+  "abilities": {
+    "added": [
+      {
+        "id": 320,
+        "name": "Special Order"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": 16,
+        "name": "Color Change",
+        "changes": [
+          {
+            "field": "description",
+            "before": "The Pokémon’s type becomes the type of the move used on it.",
+            "after": "The Pokémon becomes the same type as the move that it took damage from."
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Flash Fire",
+        "changes": [
+          {
+            "field": "status",
+            "before": null,
+            "after": "edgeCase"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "name": "Unburden",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Doubles the Pokémon’s Speed stat when its held item is consumed or lost.",
+            "after": "Doubles the Pokémon’s Speed stat when a held item is used up or lost. If the Pokémon switches out of battle, its doubled Speed stat returns to its usual value."
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "name": "Slow Start",
+        "changes": [
+          {
+            "field": "description",
+            "before": "For five turns, the Pokémon’s Attack and Speed stats are halved.",
+            "after": "Halves the Pokémon’s Attack and Speed stats for 5 turns when the Pokémon enters a battle."
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "name": "Toxic Boost",
+        "changes": [
+          {
+            "field": "description",
+            "before": "When the Pokémon is poisoned or badly poisoned, the power of its physical moves is boosted by 50%.",
+            "after": "Doubles the power of the Pokémon’s physical moves if the Pokémon is poisoned or badly poisoned."
+          }
+        ]
+      },
+      {
+        "id": 195,
+        "name": "Water Compaction",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Boosts the Defense stat sharply when the Pokémon is hit by a Water-type move.",
+            "after": "When the Pokémon takes damage from a Water-type move, its Defense stat is sharply boosted."
+          }
+        ]
+      },
+      {
+        "id": 198,
+        "name": "Stakeout",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Doubles the damage dealt to a target that has just switched into battle.",
+            "after": "Doubles the power of the Pokémon’s moves when it attacks targets that have just switched into battle."
+          }
+        ]
+      },
+      {
+        "id": 210,
+        "name": "Battle Bond",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Once per switch-in when the Pokémon knocks out a target, its Attack, Sp. Atk, and Speed stats are boosted. If a Greninja has this ability, it instead transforms into Ash-Greninja whenever it knocks out a target.",
+            "after": "When the Pokémon knocks out a target with an attack, its Attack, Sp. Atk, and Speed stats are boosted. This ability is triggered only once per battle. Greninja with this ability will instead transform into Ash-Greninja after knocking out a target."
+          }
+        ]
+      },
+      {
+        "id": 222,
+        "name": "Receiver",
+        "changes": [
+          {
+            "field": "description",
+            "before": "The Pokémon changes its Ability to match that of a defeated ally in a Double Battle.",
+            "after": "When an ally on the field is defeated, the Pokémon changes its Ability to match that of its ally."
+          }
+        ]
+      },
+      {
+        "id": 223,
+        "name": "Power of Alchemy",
+        "changes": [
+          {
+            "field": "description",
+            "before": "The Pokémon changes its Ability to match that of a defeated ally in a Double Battle.",
+            "after": "When an ally on the field is defeated, the Pokémon changes its Ability to match that of its ally."
+          }
+        ]
+      },
+      {
+        "id": 242,
+        "name": "Stalwart",
+        "changes": [
+          {
+            "field": "description",
+            "before": "The Pokémon ignores the effects of Abilities and moves that draw in moves.",
+            "after": "The Pokémon ignores the effects of Abilities and moves that draw in moves. When using its moves, the Pokémon ignores the effects of target’s substitutes."
+          }
+        ]
+      }
+    ]
+  },
+  "biomes": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "items": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "key": "EVOLUTION_ITEM",
+        "name": "Evolution Item",
+        "changes": [
+          {
+            "field": "pools",
+            "before": [
+              {
+                "pool": "player",
+                "tier": "great",
+                "weight": null,
+                "maxWeight": 8,
+                "dynamic": true
+              }
+            ],
+            "after": [
+              {
+                "pool": "player",
+                "tier": "great",
+                "weight": null,
+                "maxWeight": 10,
+                "dynamic": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "RARE_EVOLUTION_ITEM",
+        "name": "Rare Evolution Item",
+        "changes": [
+          {
+            "field": "pools",
+            "before": [
+              {
+                "pool": "player",
+                "tier": "ultra",
+                "weight": null,
+                "maxWeight": 32,
+                "dynamic": true
+              }
+            ],
+            "after": [
+              {
+                "pool": "player",
+                "tier": "ultra",
+                "weight": null,
+                "maxWeight": 40,
+                "dynamic": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "species": {
+      "added": 0,
+      "removed": 0,
+      "changed": 127
+    },
+    "moves": {
+      "added": 0,
+      "removed": 0,
+      "changed": 29
+    },
+    "abilities": {
+      "added": 1,
+      "removed": 0,
+      "changed": 11
+    },
+    "biomes": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "items": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2
+    }
+  },
+  "total": 170
+}

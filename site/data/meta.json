@@ -3,21 +3,21 @@
     "version": "1.1.0"
   },
   "game": {
-    "version": "1.12.2.8",
-    "tag": "v1.12.2.8",
-    "name": "Hotfix v1.12.2.8",
-    "publishedAt": "2026-11-18T09:18:14Z",
-    "url": "https://github.com/pagefaultgames/pokerogue/releases/tag/v1.12.2.8",
-    "commit": "915fae1ee3b3994f29e72bfd42ce7779100252f8",
-    "localesCommit": "13867fbd6295965521e8a9b7cdfa0476555ab3a0",
-    "assetsCommit": "b7ce1013491141864da412fa733d5ac585b5d453"
+    "version": "1.12.3.0",
+    "tag": "v1.12.3.0",
+    "name": "Minor Update v1.12.3.0",
+    "publishedAt": "2026-12-12T20:13:49Z",
+    "url": "https://github.com/pagefaultgames/pokerogue/releases/tag/v1.12.3.0",
+    "commit": "0b777a9e77d04336b36f0f2bde66665ff8514024",
+    "localesCommit": "bbb74c7d2c36cdf33b02c84ae8a931c4078d6cdd",
+    "assetsCommit": "2417b23e196eef1473ae862df4e2c5c33fc0c2dc"
   },
-  "generatedAt": "2026-11-18T20:39:43.946Z",
+  "generatedAt": "2026-12-13T04:38:34.633Z",
   "counts": {
     "species": 1084,
     "forms": 1500,
     "moves": 920,
-    "abilities": 319,
+    "abilities": 320,
     "biomes": 35,
     "items": 109
   }
