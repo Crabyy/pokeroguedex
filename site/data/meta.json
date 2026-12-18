@@ -3,16 +3,16 @@
     "version": "1.1.0"
   },
   "game": {
-    "version": "1.12.3.0",
-    "tag": "v1.12.3.0",
-    "name": "Minor Update v1.12.3.0",
-    "publishedAt": "2026-12-12T20:13:49Z",
-    "url": "https://github.com/pagefaultgames/pokerogue/releases/tag/v1.12.3.0",
-    "commit": "0b777a9e77d04336b36f0f2bde66665ff8514024",
-    "localesCommit": "bbb74c7d2c36cdf33b02c84ae8a931c4078d6cdd",
-    "assetsCommit": "2417b23e196eef1473ae862df4e2c5c33fc0c2dc"
+    "version": "1.12.3.1",
+    "tag": "v1.12.3.1",
+    "name": "Hotfix v1.12.3.1",
+    "publishedAt": "2026-12-18T05:42:54Z",
+    "url": "https://github.com/pagefaultgames/pokerogue/releases/tag/v1.12.3.1",
+    "commit": "578ddfee89671d60cb1954e7b7004c77e3a3dcb9",
+    "localesCommit": "82234841b68d9e95a17fb4dfce988f7f9aa9d8f5",
+    "assetsCommit": "849ba48668371eef36029e9a84ab66b8abdc6ab0"
   },
-  "generatedAt": "2026-12-13T04:38:34.633Z",
+  "generatedAt": "2026-12-18T12:58:16.223Z",
   "counts": {
     "species": 1084,
     "forms": 1500,

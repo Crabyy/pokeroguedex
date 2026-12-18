@@ -1,0 +1,489 @@
+{
+  "from": "v1.12.3.0",
+  "to": "v1.12.3.1",
+  "species": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": 69,
+        "name": "Bellsprout",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 74,
+                "level": 1
+              },
+              {
+                "move": 35,
+                "level": 7
+              },
+              {
+                "move": 51,
+                "level": 11
+              },
+              {
+                "move": 75,
+                "level": 19
+              },
+              {
+                "move": 282,
+                "level": 23
+              },
+              {
+                "move": 230,
+                "level": 27
+              },
+              {
+                "move": 398,
+                "level": 29
+              },
+              {
+                "move": 482,
+                "level": 39
+              },
+              {
+                "move": 21,
+                "level": 41
+              },
+              {
+                "move": 378,
+                "level": 44
+              },
+              {
+                "move": 438,
+                "level": 47
+              }
+            ],
+            "removed": [
+              {
+                "move": 74,
+                "level": 7
+              },
+              {
+                "move": 35,
+                "level": 11
+              },
+              {
+                "move": 51,
+                "level": 23
+              },
+              {
+                "move": 282,
+                "level": 27
+              },
+              {
+                "move": 230,
+                "level": 29
+              },
+              {
+                "move": 75,
+                "level": 39
+              },
+              {
+                "move": 398,
+                "level": 41
+              },
+              {
+                "move": 21,
+                "level": 47
+              },
+              {
+                "move": 378,
+                "level": 50
+              },
+              {
+                "move": 482,
+                "level": 54
+              },
+              {
+                "move": 438,
+                "level": 58
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "name": "Weepinbell",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 390,
+                "level": -1
+              },
+              {
+                "move": 74,
+                "level": 1
+              },
+              {
+                "move": 35,
+                "level": 7
+              },
+              {
+                "move": 51,
+                "level": 11
+              },
+              {
+                "move": 75,
+                "level": 19
+              },
+              {
+                "move": 282,
+                "level": 24
+              },
+              {
+                "move": 230,
+                "level": 29
+              },
+              {
+                "move": 398,
+                "level": 32
+              },
+              {
+                "move": 482,
+                "level": 41
+              },
+              {
+                "move": 21,
+                "level": 44
+              },
+              {
+                "move": 378,
+                "level": 47
+              },
+              {
+                "move": 438,
+                "level": 54
+              }
+            ],
+            "removed": [
+              {
+                "move": 74,
+                "level": 7
+              },
+              {
+                "move": 35,
+                "level": 11
+              },
+              {
+                "move": 51,
+                "level": 24
+              },
+              {
+                "move": 282,
+                "level": 29
+              },
+              {
+                "move": 230,
+                "level": 32
+              },
+              {
+                "move": 75,
+                "level": 44
+              },
+              {
+                "move": 398,
+                "level": 47
+              },
+              {
+                "move": 378,
+                "level": 50
+              },
+              {
+                "move": 21,
+                "level": 54
+              },
+              {
+                "move": 482,
+                "level": 58
+              },
+              {
+                "move": 438,
+                "level": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "name": "Victreebel",
+        "changes": [
+          {
+            "field": "levelMoves",
+            "added": [
+              {
+                "move": 254,
+                "level": -1
+              },
+              {
+                "move": 255,
+                "level": -1
+              },
+              {
+                "move": 256,
+                "level": -1
+              },
+              {
+                "move": 21,
+                "level": 1
+              },
+              {
+                "move": 74,
+                "level": 1
+              },
+              {
+                "move": 35,
+                "level": 7
+              },
+              {
+                "move": 51,
+                "level": 11
+              },
+              {
+                "move": 75,
+                "level": 19
+              },
+              {
+                "move": 282,
+                "level": 24
+              },
+              {
+                "move": 230,
+                "level": 29
+              },
+              {
+                "move": 398,
+                "level": 32
+              },
+              {
+                "move": 482,
+                "level": 41
+              },
+              {
+                "move": 378,
+                "level": 47
+              },
+              {
+                "move": 438,
+                "level": 54
+              },
+              {
+                "move": 437,
+                "level": 58
+              }
+            ],
+            "removed": [
+              {
+                "move": 75,
+                "level": 1
+              },
+              {
+                "move": 230,
+                "level": 1
+              },
+              {
+                "move": 74,
+                "level": 7
+              },
+              {
+                "move": 35,
+                "level": 11
+              },
+              {
+                "move": 51,
+                "level": 24
+              },
+              {
+                "move": 282,
+                "level": 29
+              },
+              {
+                "move": 437,
+                "level": 32
+              },
+              {
+                "move": 254,
+                "level": 36
+              },
+              {
+                "move": 255,
+                "level": 36
+              },
+              {
+                "move": 256,
+                "level": 36
+              },
+              {
+                "move": 398,
+                "level": 47
+              },
+              {
+                "move": 378,
+                "level": 50
+              },
+              {
+                "move": 21,
+                "level": 54
+              },
+              {
+                "move": 482,
+                "level": 58
+              },
+              {
+                "move": 438,
+                "level": 64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 250,
+        "name": "Ho-Oh",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              65
+            ],
+            "removed": [
+              690
+            ]
+          }
+        ]
+      },
+      {
+        "id": 459,
+        "name": "Snover",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 81,
+            "after": 115
+          }
+        ]
+      },
+      {
+        "id": 460,
+        "name": "Abomasnow",
+        "changes": [
+          {
+            "field": "passive",
+            "before": 81,
+            "after": 115
+          }
+        ]
+      },
+      {
+        "id": 661,
+        "name": "Fletchling",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              14,
+              370
+            ],
+            "removed": [
+              339,
+              136
+            ]
+          }
+        ]
+      },
+      {
+        "id": 793,
+        "name": "Nihilego",
+        "changes": [
+          {
+            "field": "eggMoves",
+            "added": [
+              330
+            ],
+            "removed": [
+              202
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "moves": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "abilities": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "biomes": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "items": {
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "key": "GRIP_CLAW",
+        "name": "Grip Claw",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Upon attacking, there is a X% chance the foe’s held item will be stolen.",
+            "after": "Upon attacking, there is a X% chance the opponent’s held item will be stolen."
+          }
+        ]
+      },
+      {
+        "key": "MINI_BLACK_HOLE",
+        "name": "Mini Black Hole",
+        "changes": [
+          {
+            "field": "description",
+            "before": "Every turn, the holder acquires one held item from the foe.",
+            "after": "Every turn, the holder acquires one held item from the opponent."
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "species": {
+      "added": 0,
+      "removed": 0,
+      "changed": 8
+    },
+    "moves": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "abilities": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "biomes": {
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    "items": {
+      "added": 0,
+      "removed": 0,
+      "changed": 2
+    }
+  },
+  "total": 10
+}
